@@ -74,3 +74,11 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Local tools and editable asset backups
+/.blender/
+/.unreal/
+/result
+/result-*
+*.blend[0-9]*
+.env.local

@@ -1,0 +1,26 @@
+[mcp_servers.unreal]
+url = "http://127.0.0.1:8000/mcp"
+
+[mcp_servers.blender]
+command = "nix"
+args = ["--extra-experimental-features", "nix-command flakes", "run", ".#blender-mcp"]
+startup_timeout_sec = 180
+
+[mcp_servers.texturecraft]
+command = "nix"
+args = [
+    "--extra-experimental-features", "nix-command flakes", "run", ".#texturecraft", "--",
+    "mcp", "--headless", "--read-root", "assets/artcraft", "--write-root", "assets/artcraft",
+]
+startup_timeout_sec = 180
+
+[mcp_servers.materialcraft]
+command = "nix"
+args = [
+    "--extra-experimental-features", "nix-command flakes", "run", ".#materialcraft", "--",
+    "mcp", "--headless", "--read-root", "assets/artcraft", "--write-root", "assets/artcraft",
+]
+startup_timeout_sec = 180
+
+[mcp_servers.elevenlabs]
+url = "https://api.elevenlabs.io/v1/mcp-creative"
