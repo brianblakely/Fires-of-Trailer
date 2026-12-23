@@ -22,9 +22,31 @@ check the current session. The editors may need to be started separately.
   `.mcraft` graphs and export `.mcmat` materials or baked maps.
 - **`texturecraft`** — Apply materials to meshes, paint, bake and inspect
   textures. Save layered `.tcraft` projects and export the required maps.
-- **`elevenlabs`** — Generate music, ambience, sound effects and voices.
-  Save masters in `assets/audio/`. Generation costs credits, so check an
-  existing job's status before retrying.
+- **`elevenlabs`** — Use the ElevenLabs MCP server for **all audio**.
+  Follow the audio policy below.
+
+## Audio policy
+
+All audio in the game, prototypes, cinematics, trailers and gameplay captures
+must originate from the **ElevenLabs MCP server**. This includes music,
+speech, ambience, Foley, engines, weapons, impacts, UI cues, temporary tracks
+and fallback layers. Do not synthesize sounds in code, use stock audio,
+extract a reference soundtrack or substitute another generator.
+
+Reuse existing ElevenLabs MCP masters when suitable. Check existing job status
+before retrying because generation costs credits. If a new sound is needed
+and the server is unavailable, follow the connection guide below. Leave the
+cue silent and report it until an ElevenLabs master is available.
+
+Keep masters under `assets/audio/ElevenLabs/` and record each source file,
+MCP generation ID, model and prompt in its `manifest.json`. Trimming,
+filtering, looping, pitch changes, spatialization, mixing and encoding of
+those masters are allowed. Document derived cues in `scripts/audio.py`.
+Run `./nix-develop -c python scripts/audio.py` to rebuild the bank and
+`./nix-develop -c python scripts/audio.py --check` to verify it before
+packaging or rendering. These commands use local masters and spend no credits.
+
+## Editor connections
 
 Both ArtCraft servers run headlessly through Nix. All paths they read and
 write are relative to `assets/artcraft/`. Import finished exports through

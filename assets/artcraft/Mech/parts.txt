@@ -1,0 +1,13 @@
+Hip Root -25 0 455
+ThighL Hip 0 -80 0
+ShinL ThighL 100 -29 -195
+FootL ShinL -105 -21 -195
+ThighR Hip 0 80 0
+ShinR ThighR 100 29 -195
+FootR ShinR -105 21 -195
+Torso Hip 5 0 52
+Head Torso 65 0 292
+ArmL Torso 20 -201 207
+ForeL ArmL 35 -24 -136
+ArmR Torso 20 201 207
+ForeR ArmR 35 24 -136

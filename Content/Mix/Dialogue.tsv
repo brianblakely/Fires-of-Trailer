@@ -1,0 +1,206 @@
+Job0	Pike	The refugee train's sitting in the open. Take those two rigs off the line.
+Job1	Beck	My brother went into the furnace on the last shift. Bring me the recorder.
+Job2	Pike	Water's up to the bunks. Hold that gate for 25 seconds. I'll start the pumps.
+Job3	Ward	See the red rig down in the slips? That's their commander. I want him dead.
+Job4	Finch	I've got three dead transmitters at the relay. Bring me the blue cases.
+Job5	Finch	There's a voice in the snow. Give me two seconds at each tower to pull it through.
+Job6	Beck	Two thieves took our flight cores. Tear them out of their rigs if you have to.
+Job7	Ward	Three fuel cells at the kiln. Hit them from a distance or you'll burn with them.
+Job8	Ward	That siege rig runs on shields. Kill the escorts, then go for the throat.
+Job9	Pike	Three lifters left in the whole fleet. Get them up the north road in one piece.
+Job10	Beck	Grid's dead. Feed the substations off your shield and hold the line.
+Job11	Beck	It's freezing inside the cabins. Get a fix from above and fly that heater in.
+Job12	Pike	The night train's got no brakes. Clear the patrol and throw those switches.
+Job13	Pike	They're stealing pumps while we're rationing water. Get our wells running again.
+Job14	Beck	That spare reactor is older than I am. Bring it in with the casing intact.
+Job15	Ward	They've turned the kiln into a weapons plant. Set the charges and get clear.
+Job16	Pike	We've got a man breathing on reserve air. Get him into your cab and bring him home.
+Job17	Finch	We can draw power from the high lines. Fly up, make the link, then guard the relay.
+Job18	Beck	Medicine for the floodgate crew. Run it through the blockade before we lose them.
+Job19	Pike	The siege chief's sitting on our grid. Take him down and turn the lights back on.
+Job20	Finch	Their listening posts are wired together. Tap the line and we'll hear everything.
+Job21	Ward	I've marked the lead hound. Don't let him slip away while you deal with the pack.
+Job22	Ward	Those gunners laid a minefield. Let's see how well they remember where it is.
+Job23	Finch	The jammers are cooking my receivers. Use your shield to ground them.
+Job24	Beck	You want that kiln gone? Push it past the red line. Then run like hell.
+Job25	Ward	Those locks eat bullets. Get close and put a fist through them.
+Job26	Finch	Chase that burst along the wire. We've got seconds to pull the codes.
+Job27	Ward	Two aces. Two districts. The second one will know you're coming.
+Job28	Ward	Plant the charges at Crownfall. Watch that gunner on the way out.
+Job29	Ward	The captain flies a black flag over our drydock. Tear it down.
+Job30	Finch	Those craters form a pattern. Survey the impact sites before the ash fills them in.
+Job31	Pike	One man saw who gave the order. Break him out and bring him back alive.
+Job32	Finch	An old data line runs under the water. Follow it. I'll listen for traffic.
+Job33	Beck	Looters got into the vaults. Crack the doors and see what they left us.
+Job34	Finch	That's glass coming down, pilot. Dodge the strikes and restart the weather mast.
+Job35	Ward	The old guard still protects that archive. Get past the sentries and recover it.
+Job36	Beck	Three vents are about to let go. Move fast or they'll boil you in that suit.
+Job37	Pike	Every settlement gets a copy of the order. Deliver them by hand.
+Job38	Finch	Once I go live, they'll hear us for miles. Keep them off the transmitter.
+Job39	Ward	The marshal signed that order. Breach his bunker. Give us the all clear when it's done.
+Paid0	Pike	I see the train moving. You just saved a hundred men.
+Paid1	Beck	That's him. Right there, laughing on the tape.
+Paid2	Pike	Pumps are turning. We're gaining on it.
+Paid3	Ward	Red rig's down. Dock crews can go back to work.
+Paid4	Finch	Three signals, all on the same frequency. Someone's calling us home.
+Paid5	Finch	That's a pilot reading names. He's still looking for survivors.
+Paid6	Beck	Both cores are hot. We'll be flying by dawn.
+Paid7	Ward	I felt that one through the floor.
+Paid8	Ward	The siege is over. Take a breath, Kestrel.
+Paid9	Pike	Freight's in. I owe you a drink.
+Paid10	Beck	Look at that needle climb. We've got current!
+Paid11	Beck	First time in weeks I can feel my fingers.
+Paid12	Pike	He made the turn. Hell, I thought we'd lost him.
+Paid13	Pike	Clean water. Let the crews fill their tanks.
+Paid14	Beck	Listen to that old heart beat.
+Paid15	Ward	That was their last production line.
+Paid16	Pike	He's asleep. Wouldn't let go of your harness.
+Paid17	Finch	The high lines are humming again. Just like your father said they would.
+Paid18	Beck	The medic's got it. You cut that close.
+Paid19	Pike	I can see every window in the valley. You did it, son.
+Paid20	Finch	I've got their captain on the wire. He sounds scared.
+Paid21	Ward	That's the last of the pack.
+Paid22	Ward	Remind me never to chase you.
+Paid23	Finch	There you are. Loud and clear.
+Paid24	Beck	That kiln's going to be cooling for a hundred years.
+Paid25	Ward	Clean break. Our boys can get through now.
+Paid26	Finch	Codes are good. I'm in their command net.
+Paid27	Ward	I trained those two. They used to be good men.
+Paid28	Ward	Crownfall's open. I'm sending the ground crews in.
+Paid29	Knox	You took a dock, pilot. I still own the sky.
+Paid30	Finch	Every impact was dead center on a shelter. That was deliberate.
+Paid31	Pike	He's asking for a pen. Says he'll put it all in writing.
+Paid32	Finch	A military address. This line goes straight to the marshal.
+Paid33	Beck	They took the rings off the dead. Left the records behind.
+Paid34	Finch	The mast logged the whole attack. Every launch.
+Paid35	Ward	I know that signature. I saluted that bastard.
+Paid36	Beck	You're through. Don't look back.
+Paid37	Pike	Every foreman has a copy. They won't bury it this time.
+Paid38	Finch	We're off the air. The whole valley heard it.
+Paid39	Reed	All clear. Dad, if you're out there... it's safe to come home.
+Memory0	Reed	My father built the high lines.
+Memory1	Reed	From the cockpit of a thirty-foot rig, he lifted every beam.
+Memory2	Reed	He was still on shift when the horizon caught fire.
+Memory3	Reed	I heard him seal the hatch. Then the radio went dead.
+Memory4	Reed	Years later, I dug his rig out of the ash.
+Memory5	Reed	It took parts from six wrecks to make it walk.
+Memory6	Reed	I take contracts to keep it walking.
+Leave0	Reed	At dawn the relay answered. Five lifters were on their way.
+Leave1	Reed	The last one carried a machine with my father's call sign.
+Leave2	Reed	For the first time since the fire, we were building something.
+Inbound	Ward	Raiders on approach! Cover the evacuation!
+LastWave	Ward	Second flight! Command rig on the right!
+Recorder	Beck	Got the link. Get that recorder out of there!
+Ambush	Pike	Contact! Get between them and the lifters!
+ShieldDown	Ward	His shield's gone! Hit him now!
+Critical	Beck	Armor's peeling off! Patch it or get clear!
+Rebuild	Beck	Easy, son. You're back at the depot. Give it a second.
+Chief	Ward	That's the siege chief. Don't let him near the grid!
+Captain	Knox	You're a long way from your train, little man.
+Marshal	Knox	I gave that order once. I'd give it again.
+Refit	Beck	Try the trigger now. I tuned it myself.
+Pilot	Reed	Kestrel moving. Keep this channel open.
+Greet0	Beck	Pull in beside the crane. The forge is hot, if you've got scrap to melt.
+Greet1	Finch	Come in out of the wind. I've got something for that cooling loop.
+Greet2	Pike	Water's free. Anything made of steel, we have to talk about.
+Greet3	Ward	Keep your weapons cold in the yard. My crew can help with the rest.
+Greet4	Jack	You caught me between stops. Let's see what you've got in that rack.
+Greet5	Tom	I make one lap of the basin a day. After that, you're on your own.
+Talk0	Beck	The Union brings us coal. Keep their flag up and I'll pass the savings on.
+Talk1	Finch	My father ran this station alone for eleven winters. I lasted three nights.
+Talk2	Pike	If you hear a mayday, put your shield over the wreck. It'll jump the pilot's battery.
+Talk3	Ward	You take enough of their ground, the Directorate will put a price on your cockpit.
+Talk4	Jack	I know a man who can make a bounty disappear. Costs a bit, mind.
+Talk5	Tom	See those headlights up on the bypass? Some nights I follow them just for company.
+War	Ward	Directorate armor crossing the line. Union crews are taking fire!
+Victory	Ward	That's our flag on the mast. We're holding the ground.
+Hunt	Holt	Kestrel Seven. That's a very good price for a very old machine.
+Escaped	Pike	Your bounty's been pulled. For now, at least.
+SOS0	Miles	Mayday! My hatch is welded shut. They're coming back for another pass!
+SOS1	Miles	Can anyone hear me? Reactor's cold. I need a jump before the air runs out.
+SOS2	Miles	They hit my rig on the way in. I'm bleeding out here. Please, somebody!
+Rescue	Miles	I can feel the pumps kicking in. Thank you. I thought I was dead.
+LostSignal	Finch	We lost his signal. I'll mark the spot for the recovery crew.
+Tracked	Finch	Your call sign just came up on the bounty net. Watch your back.
+Raid	Pike	They're back on the road. Watch the ridge above the wreck.
+PoserOrder	Poser	Poser here. Walk the line. Straight ahead. I painted it for a reason.
+PoserFire	Poser	You can't just make up a road!
+PoserClear	Poser	Perfectly straight. Carry on.
+PoserDown	Poser	That was... a very straight shot.
+AskGloves	Reed	Why are there two left gloves on your bench?
+ReplyGloves	Beck	One to wear. One to wave at the foreman while I had both hands in his gearbox.
+AskLaugh	Reed	What made your brother laugh on that tape?
+ReplyLaugh	Beck	I was singing into the wrong end of the radio. I thought I'd turned it off. I've got the whole song now.
+AskRent	Reed	What's the Union paying you to keep that flag up?
+ReplyRent	Beck	Two sacks of coal and a decent night's sleep. I only get the coal.
+AskWinter	Reed	What happened on the third night?
+ReplyWinter	Finch	I heard Dad call for a relief crew. Then he called again. Same cough, same breath. The repeater was thawing out.
+AskRepeat	Reed	Did you switch it off?
+ReplyRepeat	Finch	For an hour. Then I made two cups of tea and switched it back on.
+AskBroadcast	Reed	Who answered when we aired the order?
+ReplyBroadcast	Finch	Sixteen stations. First thing every one asked was whether the others had heard it too.
+AskFare	Reed	How much water does it take to get a train moving?
+ReplyFare	Pike	Enough to start a fight. That's why we fill the boiler after dark.
+AskReservoir	Reed	Where do you get it all?
+ReplyReservoir	Pike	Office block, down in the lake. Top six floors are dry. Bottom thirty make a lovely tank.
+AskOwed	Reed	How's the pilot I pulled out?
+ReplyOwed	Pike	Miles? Back on his feet. Keeps a spare battery under his bunk now. Won't tell me where he got it. I know where I lost one.
+AskSalute	Reed	You still salute when the yard horn goes.
+ReplySalute	Ward	Left hand's worse. Still reaches for a cap I threw in the river nine years ago.
+AskCap	Reed	What made you throw it in?
+ReplyCap	Ward	First day on ration duty. They had me weigh a man's tools before I could let him eat.
+AskOrders	Reed	You recognized Knox's signature. From where?
+ReplyOrders	Ward	My discharge papers. Said I was medically unfit. I'd told him I could see perfectly well what he was doing.
+AskPrice	Reed	What's the most expensive thing you've hauled?
+ReplyPrice	Jack	A pear. One green pear, packed in wool. Man at the kiln traded me a whole leg assembly for it.
+AskSeed	Reed	Did he eat it?
+ReplySeed	Jack	Oh, sure. Split it six ways. Go up there in spring. You'll see what he did with the seeds.
+AskWarrant	Reed	How'd they put a price on me so fast?
+ReplyWarrant	Jack	They buy the weighbridge slips. That left foot of yours lands three tons heavier than the right. I'd know it anywhere.
+AskLights	Reed	Ever catch up to those headlights?
+ReplyLights	Tom	Once. Two lamps on a cable, moving at walking speed. Followed them all the way to a hole in the snow.
+AskLamps	Reed	What was down there?
+ReplyLamps	Tom	A platform. Forty men waiting for the first train in six years. I didn't have the heart to tell them I sold the rails.
+AskPoser	Reed	Did you know Poser?
+ReplyPoser	Tom	He'd make me walk it twice. Once for each set of tracks. Course, he always had a pot on when I got there.
+AskRoad	Reed	Who put you in charge of this road?
+ReplyRoad	Poser	I was appointed by the other two men on the roads committee. Both of whom I appointed.
+AskPaint	Reed	What happens if I step off the line?
+ReplyPaint	Poser	Used to be a drop of nine hundred feet. We filled it in. Some of those lads are still down there.
+AskEdge	Reed	Were you there when it gave way?
+ReplyEdge	Poser	I was waving them through. Same as I waved you through.
+AskTags	Reed	Why hang the tags with the names facing in?
+ReplyTags	Rusk	Wind wears the letters off. I lost half a shift before I caught on.
+AskReed	Reed	Have you got one for Reed? My father.
+ReplyReed	Rusk	Two. One came off a coat. The other came through the pay chute six minutes after the fire. Ask Vale about that clock.
+AskNames	Reed	Was that you reading names up on the ridge?
+ReplyNames	Rusk	Every Sunday. Had to start at the other end of the alphabet this week. The boys at Zinc said it was getting late.
+AskReturn	Reed	The chute runs on gravity. His tag could've been in there for hours.
+ReplyReturn	Rusk	Could've been. It was warm, Tom. I held it in my hand.
+AskWire	Reed	What's that wire tied to your wrist?
+ReplyWire	Bell	Phone line. If I drop it, somebody's got to climb down there. I'm somebody.
+AskCall	Reed	Who's on the other end?
+ReplyCall	Bell	A bloke in a lift. He's got a stove, a mattress, six floors of potatoes. Only rings when he wants a crossword clue.
+AskSix	Reed	Was there still power after the blast?
+ReplySix	Bell	Phone had its own battery. Those six minutes are on the fault reel. Listen close and you can hear the pay chute open.
+AskHear	Reed	Can you hear anybody speak?
+ReplyHear	Bell	One word. Again. Then the handle goes round a second time.
+AskClock	Reed	Why leave the clock at ten oh eight?
+ReplyClock	Vale	The flash came at ten oh two. I kept the shift open six more minutes. Men were still punching out.
+AskWage	Reed	Did anybody get paid for those six minutes?
+ReplyWage	Vale	Oh yes. Time and a half. I still have the envelopes. Every Friday I move them to a different drawer.
+AskChute	Reed	Rusk says my father's tag came down after the fire.
+ReplyChute	Vale	The chute runs on gravity. A tag could hang in there all day. Bell keeps the fault reels. Ask him what he heard.
+AskHandle	Reed	Bell heard the handle turn twice. What does that mean?
+ReplyHandle	Vale	First turn sends your own tag down. Second lets you clock out a man who can't reach the handle.
+Greet9	Poser	You may step off the line now. Mind the paint.
+Greet10	Rusk	Give me your name, son. You'd be surprised how many men don't know they're missing.
+Greet11	Bell	Hold up! You're standing on the phone. There. Can you hear me now?
+Greet12	Vale	Shift's over. You can sit a while if you like.
+AirOut	Reed	Miles, you breathing all right in there?
+AirBack	Miles	Yeah. First time in my life I've been glad to smell hot oil.
+Beds	Ward	Get those bunks out of the cellar. Boys can sleep upstairs tonight.
+Tax	Ward	Their flag's up. First thing they'll take is the scales.
+Debt	Holt	You know what I get for bringing you in? Two winters of heat.
+Bounty	Reed	That's an expensive way to get warm, Holt.
+Hush	Finch	Leave the channel open a minute. Sometimes they can still hear us.
